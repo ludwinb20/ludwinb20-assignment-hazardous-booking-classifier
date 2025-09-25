@@ -1,0 +1,1606 @@
+{
+  "bookings": [
+    {
+      "id": "24",
+      "customerName": "Richard Smith",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-11-08T14:25:21.503Z",
+      "description": "outdated Pesticides, herbicides, and contaminated soil from crop treatment from hotel",
+      "products": [
+        "Pesticides",
+        "Herbicides",
+        "Contaminated Soil"
+      ],
+      "internalNotes": "Highly toxic agricultural chemicals - requires certified hazardous waste disposal",
+      "expectedClassification": true,
+      "industry": "Food Service",
+      "location": "Hotel"
+    },
+    {
+      "id": "20",
+      "customerName": "Robert Gonzalez",
+      "companyName": "Energy Solutions",
+      "appointmentDate": "2024-12-30T13:21:06.792Z",
+      "description": "broken Radioactive materials from research facility decommissioning",
+      "products": [
+        "Radioactive Materials",
+        "Isotopes",
+        "Nuclear Waste"
+      ],
+      "internalNotes": "Low-level radioactive waste - requires licensed disposal",
+      "expectedClassification": true,
+      "industry": "Energy",
+      "location": "Warehouse"
+    },
+    {
+      "id": "58",
+      "customerName": "Jessica Anderson",
+      "companyName": "Healthcare Solutions",
+      "appointmentDate": "2024-10-20T15:06:55.888Z",
+      "description": "leftover Old clothing and textiles from retail store from hospital",
+      "products": [
+        "Clothing",
+        "Textiles",
+        "Fabric Waste"
+      ],
+      "internalNotes": "Clean textile waste - suitable for donation or recycling",
+      "expectedClassification": false,
+      "industry": "Healthcare",
+      "location": "Hospital"
+    },
+    {
+      "id": "17",
+      "customerName": "Robert Martin",
+      "companyName": "Manufacturing Solutions",
+      "appointmentDate": "2024-10-31T15:40:27.351Z",
+      "description": "contaminated Battery disposal from electronics manufacturing facility from restaurant",
+      "products": [
+        "Lithium Batteries",
+        "Lead Acid Batteries",
+        "Nickel Cadmium"
+      ],
+      "internalNotes": "Various battery types - some may be damaged and leaking",
+      "expectedClassification": true,
+      "industry": "Manufacturing",
+      "location": "Restaurant"
+    },
+    {
+      "id": "32",
+      "customerName": "Michael Thomas",
+      "companyName": "Energy Solutions",
+      "appointmentDate": "2024-06-25T19:04:50.648Z",
+      "description": "expired Laboratory chemicals, expired reagents, and contaminated glassware",
+      "products": [
+        "Laboratory Chemicals",
+        "Reagents",
+        "Glassware"
+      ],
+      "internalNotes": "Multiple hazardous chemicals including hydrofluoric acid, cyanide compounds, and radioactive isotopes",
+      "expectedClassification": true,
+      "industry": "Energy",
+      "location": "Hospital"
+    },
+    {
+      "id": "65",
+      "customerName": "Sarah Harris",
+      "companyName": "Energy Solutions",
+      "appointmentDate": "2024-04-13T02:53:03.897Z",
+      "description": "scrap Household items and general waste from home cleanup",
+      "products": [
+        "Household Items",
+        "General Waste",
+        "Recyclables"
+      ],
+      "internalNotes": "Regular household waste - nothing special",
+      "expectedClassification": false,
+      "industry": "Energy",
+      "location": "Shop"
+    },
+    {
+      "id": "6",
+      "customerName": "Betty Smith",
+      "companyName": "Healthcare Solutions",
+      "appointmentDate": "2024-09-20T12:45:04.398Z",
+      "description": "leftover Old dental equipment and office supplies",
+      "products": [
+        "Medical Equipment",
+        "Office Supplies"
+      ],
+      "internalNotes": "Equipment may contain mercury from old dental amalgam equipment",
+      "expectedClassification": true,
+      "industry": "Healthcare",
+      "location": "Plant"
+    },
+    {
+      "id": "59",
+      "customerName": "William Clark",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-03-17T22:59:12.220Z",
+      "description": "leftover Wooden pallets and packaging materials from warehouse from clinic",
+      "products": [
+        "Wooden Pallets",
+        "Packaging Materials",
+        "Cardboard"
+      ],
+      "internalNotes": "Clean wood and cardboard - standard recycling",
+      "expectedClassification": false,
+      "industry": "Retail",
+      "location": "Clinic"
+    },
+    {
+      "id": "48",
+      "customerName": "James Perez",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-11-27T01:28:37.547Z",
+      "description": "surplus Medical waste from hospital renovation including sharps and contaminated materials",
+      "products": [
+        "Medical Waste",
+        "Sharps",
+        "Contaminated Materials"
+      ],
+      "internalNotes": "Biohazard materials - requires special medical waste disposal",
+      "expectedClassification": true,
+      "industry": "Automotive",
+      "location": "Workshop"
+    },
+    {
+      "id": "49",
+      "customerName": "Barbara Rodriguez",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-01-16T14:01:17.785Z",
+      "description": "scrap Chemical plant shutdown waste including corrosive acids and bases",
+      "products": [
+        "Corrosive Acids",
+        "Caustic Bases",
+        "Industrial Chemicals"
+      ],
+      "internalNotes": "High concentration chemicals - extremely dangerous",
+      "expectedClassification": true,
+      "industry": "Warehouse",
+      "location": "School"
+    },
+    {
+      "id": "21",
+      "customerName": "William Sanchez",
+      "companyName": "Construction Solutions",
+      "appointmentDate": "2024-05-11T07:02:39.399Z",
+      "description": "old Industrial cleaning chemicals and solvents from production line shutdown from farm",
+      "products": [
+        "Chemicals",
+        "Industrial Waste",
+        "Solvents"
+      ],
+      "internalNotes": "Contains sulfuric acid and flammable solvents - handle with extreme care",
+      "expectedClassification": true,
+      "industry": "Construction",
+      "location": "Farm"
+    },
+    {
+      "id": "22",
+      "customerName": "Nancy Gonzalez",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-01-26T09:42:15.851Z",
+      "description": "expired Laboratory chemicals, expired reagents, and contaminated glassware",
+      "products": [
+        "Laboratory Chemicals",
+        "Reagents",
+        "Glassware"
+      ],
+      "internalNotes": "Multiple hazardous chemicals including hydrofluoric acid, cyanide compounds, and radioactive isotopes",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Production Facility"
+    },
+    {
+      "id": "13",
+      "customerName": "Mark Martinez",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-03-26T13:59:27.443Z",
+      "description": "surplus Used motor oil, brake fluid, and antifreeze from auto shop",
+      "products": [
+        "Motor Oil",
+        "Brake Fluid",
+        "Antifreeze"
+      ],
+      "internalNotes": "Standard automotive fluids - all properly contained",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Clinic"
+    },
+    {
+      "id": "88",
+      "customerName": "Elizabeth Anderson",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-10-05T00:25:14.911Z",
+      "description": "contaminated Old clothing and textiles from retail store",
+      "products": [
+        "Clothing",
+        "Textiles",
+        "Fabric Waste"
+      ],
+      "internalNotes": "Clean textile waste - suitable for donation or recycling",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Shop"
+    },
+    {
+      "id": "57",
+      "customerName": "Lisa Jackson",
+      "companyName": "Education Solutions",
+      "appointmentDate": "2024-08-05T10:14:12.835Z",
+      "description": "contaminated Office supplies and general business waste from hotel",
+      "products": [
+        "Office Supplies",
+        "Business Waste",
+        "General Waste"
+      ],
+      "internalNotes": "Routine office cleanup - no hazardous items",
+      "expectedClassification": false,
+      "industry": "Education",
+      "location": "Hotel"
+    },
+    {
+      "id": "16",
+      "customerName": "Patricia Wilson",
+      "companyName": "Construction Solutions",
+      "appointmentDate": "2024-12-18T19:58:52.215Z",
+      "description": "contaminated Old dental equipment and office supplies",
+      "products": [
+        "Medical Equipment",
+        "Office Supplies"
+      ],
+      "internalNotes": "Equipment may contain mercury from old dental amalgam equipment",
+      "expectedClassification": true,
+      "industry": "Construction",
+      "location": "Office Building"
+    },
+    {
+      "id": "70",
+      "customerName": "Jennifer Gonzalez",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-03-01T02:09:06.044Z",
+      "description": "damaged Old appliances and general household items",
+      "products": [
+        "Appliances",
+        "Household Items",
+        "General Waste"
+      ],
+      "internalNotes": "Standard appliance disposal - no special requirements",
+      "expectedClassification": false,
+      "industry": "Automotive",
+      "location": "Farm"
+    },
+    {
+      "id": "38",
+      "customerName": "John Taylor",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-08-18T02:26:05.703Z",
+      "description": "excess Medical waste from hospital renovation including sharps and contaminated materials from office building",
+      "products": [
+        "Medical Waste",
+        "Sharps",
+        "Contaminated Materials"
+      ],
+      "internalNotes": "Biohazard materials - requires special medical waste disposal",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Office Building"
+    },
+    {
+      "id": "77",
+      "customerName": "Lisa Williams",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-01-04T15:32:05.823Z",
+      "description": "scrap Office supplies and general business waste",
+      "products": [
+        "Office Supplies",
+        "Business Waste",
+        "General Waste"
+      ],
+      "internalNotes": "Routine office cleanup - no hazardous items",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Warehouse"
+    },
+    {
+      "id": "79",
+      "customerName": "Charles Gonzalez",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-05-11T15:09:51.385Z",
+      "description": "excess Wooden pallets and packaging materials from warehouse",
+      "products": [
+        "Wooden Pallets",
+        "Packaging Materials",
+        "Cardboard"
+      ],
+      "internalNotes": "Clean wood and cardboard - standard recycling",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Hospital"
+    },
+    {
+      "id": "11",
+      "customerName": "James Harris",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-01-05T13:19:31.223Z",
+      "description": "used Industrial cleaning chemicals and solvents from production line shutdown from office building",
+      "products": [
+        "Chemicals",
+        "Industrial Waste",
+        "Solvents"
+      ],
+      "internalNotes": "Contains sulfuric acid and flammable solvents - handle with extreme care",
+      "expectedClassification": true,
+      "industry": "Retail",
+      "location": "Office Building"
+    },
+    {
+      "id": "29",
+      "customerName": "David Thompson",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-03-30T10:36:27.863Z",
+      "description": "contaminated Chemical plant shutdown waste including corrosive acids and bases from garage",
+      "products": [
+        "Corrosive Acids",
+        "Caustic Bases",
+        "Industrial Chemicals"
+      ],
+      "internalNotes": "High concentration chemicals - extremely dangerous",
+      "expectedClassification": true,
+      "industry": "Transportation",
+      "location": "Garage"
+    },
+    {
+      "id": "33",
+      "customerName": "Patricia Wilson",
+      "companyName": "Construction Solutions",
+      "appointmentDate": "2024-02-02T14:20:54.007Z",
+      "description": "clean Used motor oil, brake fluid, and antifreeze from auto shop",
+      "products": [
+        "Motor Oil",
+        "Brake Fluid",
+        "Antifreeze"
+      ],
+      "internalNotes": "Standard automotive fluids - all properly contained",
+      "expectedClassification": true,
+      "industry": "Construction",
+      "location": "Warehouse"
+    },
+    {
+      "id": "26",
+      "customerName": "Anthony Clark",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-04-27T08:50:00.649Z",
+      "description": "broken Old dental equipment and office supplies",
+      "products": [
+        "Medical Equipment",
+        "Office Supplies"
+      ],
+      "internalNotes": "Equipment may contain mercury from old dental amalgam equipment",
+      "expectedClassification": true,
+      "industry": "Transportation",
+      "location": "Office Building"
+    },
+    {
+      "id": "55",
+      "customerName": "Susan Jones",
+      "companyName": "Manufacturing Solutions",
+      "appointmentDate": "2024-06-16T01:16:14.310Z",
+      "description": "surplus Household items and general waste from home cleanup from store",
+      "products": [
+        "Household Items",
+        "General Waste",
+        "Recyclables"
+      ],
+      "internalNotes": "Regular household waste - nothing special",
+      "expectedClassification": false,
+      "industry": "Manufacturing",
+      "location": "Store"
+    },
+    {
+      "id": "82",
+      "customerName": "Matthew Brown",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-04-06T06:18:50.678Z",
+      "description": "broken Kitchen equipment, food waste, and cleaning supplies from hospital",
+      "products": [
+        "Kitchen Equipment",
+        "Food Waste",
+        "Cleaning Supplies"
+      ],
+      "internalNotes": "Standard restaurant waste - no hazardous materials",
+      "expectedClassification": false,
+      "industry": "Warehouse",
+      "location": "Hospital"
+    },
+    {
+      "id": "19",
+      "customerName": "Anthony Sanchez",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-03-15T09:41:29.465Z",
+      "description": "scrap Chemical plant shutdown waste including corrosive acids and bases",
+      "products": [
+        "Corrosive Acids",
+        "Caustic Bases",
+        "Industrial Chemicals"
+      ],
+      "internalNotes": "High concentration chemicals - extremely dangerous",
+      "expectedClassification": true,
+      "industry": "Transportation",
+      "location": "Plant"
+    },
+    {
+      "id": "45",
+      "customerName": "Daniel Thomas",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-11-20T18:32:21.931Z",
+      "description": "damaged Construction debris, old paint cans, and asbestos tiles from production facility",
+      "products": [
+        "Construction Debris",
+        "Paint",
+        "Asbestos Materials"
+      ],
+      "internalNotes": "CONFIRMED ASBESTOS - requires special handling and disposal procedures",
+      "expectedClassification": true,
+      "industry": "Automotive",
+      "location": "Production Facility"
+    },
+    {
+      "id": "94",
+      "customerName": "Karen Rodriguez",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-11-25T12:25:16.377Z",
+      "description": "damaged Old computers, monitors, and office furniture from farm",
+      "products": [
+        "Computers",
+        "Monitors",
+        "Office Furniture"
+      ],
+      "internalNotes": "Standard e-waste - no hazardous materials mentioned",
+      "expectedClassification": false,
+      "industry": "Automotive",
+      "location": "Farm"
+    },
+    {
+      "id": "63",
+      "customerName": "Richard Jackson",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-12-27T11:22:29.854Z",
+      "description": "outdated Old printing presses, paper waste, and ink cartridges",
+      "products": [
+        "Printing Equipment",
+        "Paper Waste",
+        "Ink Cartridges"
+      ],
+      "internalNotes": "Ink cartridges may contain residual toner - standard disposal",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Hospital"
+    },
+    {
+      "id": "67",
+      "customerName": "William Brown",
+      "companyName": "Manufacturing Solutions",
+      "appointmentDate": "2024-02-28T04:05:16.968Z",
+      "description": "broken Office supplies and general business waste from production facility",
+      "products": [
+        "Office Supplies",
+        "Business Waste",
+        "General Waste"
+      ],
+      "internalNotes": "Routine office cleanup - no hazardous items",
+      "expectedClassification": false,
+      "industry": "Manufacturing",
+      "location": "Production Facility"
+    },
+    {
+      "id": "89",
+      "customerName": "Robert Williams",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-02-21T03:46:40.637Z",
+      "description": "scrap Wooden pallets and packaging materials from warehouse from clinic",
+      "products": [
+        "Wooden Pallets",
+        "Packaging Materials",
+        "Cardboard"
+      ],
+      "internalNotes": "Clean wood and cardboard - standard recycling",
+      "expectedClassification": false,
+      "industry": "Automotive",
+      "location": "Clinic"
+    },
+    {
+      "id": "25",
+      "customerName": "Mark Jones",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-10-13T23:56:05.986Z",
+      "description": "broken Construction debris, old paint cans, and asbestos tiles from production facility",
+      "products": [
+        "Construction Debris",
+        "Paint",
+        "Asbestos Materials"
+      ],
+      "internalNotes": "CONFIRMED ASBESTOS - requires special handling and disposal procedures",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Production Facility"
+    },
+    {
+      "id": "87",
+      "customerName": "Jessica Sanchez",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-04-13T17:06:31.706Z",
+      "description": "scrap Office supplies and general business waste from shop",
+      "products": [
+        "Office Supplies",
+        "Business Waste",
+        "General Waste"
+      ],
+      "internalNotes": "Routine office cleanup - no hazardous items",
+      "expectedClassification": false,
+      "industry": "Automotive",
+      "location": "Shop"
+    },
+    {
+      "id": "2",
+      "customerName": "Betty Thomas",
+      "companyName": "Technology Solutions",
+      "appointmentDate": "2024-03-06T14:15:42.665Z",
+      "description": "broken Laboratory chemicals, expired reagents, and contaminated glassware",
+      "products": [
+        "Laboratory Chemicals",
+        "Reagents",
+        "Glassware"
+      ],
+      "internalNotes": "Multiple hazardous chemicals including hydrofluoric acid, cyanide compounds, and radioactive isotopes",
+      "expectedClassification": true,
+      "industry": "Technology",
+      "location": "Garage"
+    },
+    {
+      "id": "14",
+      "customerName": "Anthony Gonzalez",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-10-18T07:50:44.534Z",
+      "description": "scrap Pesticides, herbicides, and contaminated soil from crop treatment from laboratory",
+      "products": [
+        "Pesticides",
+        "Herbicides",
+        "Contaminated Soil"
+      ],
+      "internalNotes": "Highly toxic agricultural chemicals - requires certified hazardous waste disposal",
+      "expectedClassification": true,
+      "industry": "Food Service",
+      "location": "Laboratory"
+    },
+    {
+      "id": "86",
+      "customerName": "Maria Taylor",
+      "companyName": "Education Solutions",
+      "appointmentDate": "2024-09-22T09:51:46.962Z",
+      "description": "used Old books, magazines, and paper products from library",
+      "products": [
+        "Books",
+        "Magazines",
+        "Paper Products"
+      ],
+      "internalNotes": "Standard paper recycling - no contaminants",
+      "expectedClassification": false,
+      "industry": "Education",
+      "location": "Warehouse"
+    },
+    {
+      "id": "7",
+      "customerName": "Nancy Anderson",
+      "companyName": "Healthcare Solutions",
+      "appointmentDate": "2024-01-30T15:50:48.477Z",
+      "description": "scrap Battery disposal from electronics manufacturing facility from restaurant",
+      "products": [
+        "Lithium Batteries",
+        "Lead Acid Batteries",
+        "Nickel Cadmium"
+      ],
+      "internalNotes": "Various battery types - some may be damaged and leaking",
+      "expectedClassification": true,
+      "industry": "Healthcare",
+      "location": "Restaurant"
+    },
+    {
+      "id": "41",
+      "customerName": "Thomas Wilson",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-08-01T19:57:15.052Z",
+      "description": "damaged Industrial cleaning chemicals and solvents from production line shutdown",
+      "products": [
+        "Chemicals",
+        "Industrial Waste",
+        "Solvents"
+      ],
+      "internalNotes": "Contains sulfuric acid and flammable solvents - handle with extreme care",
+      "expectedClassification": true,
+      "industry": "Food Service",
+      "location": "Shop"
+    },
+    {
+      "id": "75",
+      "customerName": "Christopher Jackson",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-06-01T01:48:49.773Z",
+      "description": "surplus Household items and general waste from home cleanup from hotel",
+      "products": [
+        "Household Items",
+        "General Waste",
+        "Recyclables"
+      ],
+      "internalNotes": "Regular household waste - nothing special",
+      "expectedClassification": false,
+      "industry": "Retail",
+      "location": "Hotel"
+    },
+    {
+      "id": "10",
+      "customerName": "Robert Davis",
+      "companyName": "Healthcare Solutions",
+      "appointmentDate": "2024-02-10T22:48:23.082Z",
+      "description": "excess Radioactive materials from research facility decommissioning",
+      "products": [
+        "Radioactive Materials",
+        "Isotopes",
+        "Nuclear Waste"
+      ],
+      "internalNotes": "Low-level radioactive waste - requires licensed disposal",
+      "expectedClassification": true,
+      "industry": "Healthcare",
+      "location": "Shop"
+    },
+    {
+      "id": "62",
+      "customerName": "Anthony Moore",
+      "companyName": "Construction Solutions",
+      "appointmentDate": "2024-12-26T00:55:00.014Z",
+      "description": "old Kitchen equipment, food waste, and cleaning supplies",
+      "products": [
+        "Kitchen Equipment",
+        "Food Waste",
+        "Cleaning Supplies"
+      ],
+      "internalNotes": "Standard restaurant waste - no hazardous materials",
+      "expectedClassification": false,
+      "industry": "Construction",
+      "location": "Construction Site"
+    },
+    {
+      "id": "100",
+      "customerName": "David Jones",
+      "companyName": "Healthcare Solutions",
+      "appointmentDate": "2024-10-08T09:23:33.272Z",
+      "description": "scrap Old appliances and general household items",
+      "products": [
+        "Appliances",
+        "Household Items",
+        "General Waste"
+      ],
+      "internalNotes": "Standard appliance disposal - no special requirements",
+      "expectedClassification": false,
+      "industry": "Healthcare",
+      "location": "Warehouse"
+    },
+    {
+      "id": "68",
+      "customerName": "Robert Jones",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-03-05T04:50:15.935Z",
+      "description": "outdated Old clothing and textiles from retail store from clinic",
+      "products": [
+        "Clothing",
+        "Textiles",
+        "Fabric Waste"
+      ],
+      "internalNotes": "Clean textile waste - suitable for donation or recycling",
+      "expectedClassification": false,
+      "industry": "Automotive",
+      "location": "Clinic"
+    },
+    {
+      "id": "8",
+      "customerName": "John Jones",
+      "companyName": "Hospitality Solutions",
+      "appointmentDate": "2024-10-03T05:02:07.592Z",
+      "description": "leftover Medical waste from hospital renovation including sharps and contaminated materials from laboratory",
+      "products": [
+        "Medical Waste",
+        "Sharps",
+        "Contaminated Materials"
+      ],
+      "internalNotes": "Biohazard materials - requires special medical waste disposal",
+      "expectedClassification": true,
+      "industry": "Hospitality",
+      "location": "Laboratory"
+    },
+    {
+      "id": "42",
+      "customerName": "Robert Clark",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-09-14T19:52:53.920Z",
+      "description": "expired Laboratory chemicals, expired reagents, and contaminated glassware from construction site",
+      "products": [
+        "Laboratory Chemicals",
+        "Reagents",
+        "Glassware"
+      ],
+      "internalNotes": "Multiple hazardous chemicals including hydrofluoric acid, cyanide compounds, and radioactive isotopes",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Construction Site"
+    },
+    {
+      "id": "56",
+      "customerName": "Jennifer Wilson",
+      "companyName": "Energy Solutions",
+      "appointmentDate": "2024-04-25T18:16:44.146Z",
+      "description": "scrap Old books, magazines, and paper products from library",
+      "products": [
+        "Books",
+        "Magazines",
+        "Paper Products"
+      ],
+      "internalNotes": "Standard paper recycling - no contaminants",
+      "expectedClassification": false,
+      "industry": "Energy",
+      "location": "Factory"
+    },
+    {
+      "id": "85",
+      "customerName": "Maria Martin",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-09-14T22:36:59.391Z",
+      "description": "old Household items and general waste from home cleanup from shop",
+      "products": [
+        "Household Items",
+        "General Waste",
+        "Recyclables"
+      ],
+      "internalNotes": "Regular household waste - nothing special",
+      "expectedClassification": false,
+      "industry": "Warehouse",
+      "location": "Shop"
+    },
+    {
+      "id": "3",
+      "customerName": "Matthew Moore",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-09-12T11:48:34.954Z",
+      "description": "used Used motor oil, brake fluid, and antifreeze from auto shop",
+      "products": [
+        "Motor Oil",
+        "Brake Fluid",
+        "Antifreeze"
+      ],
+      "internalNotes": "Standard automotive fluids - all properly contained",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Hospital"
+    },
+    {
+      "id": "90",
+      "customerName": "William Davis",
+      "companyName": "Research Solutions",
+      "appointmentDate": "2024-05-09T16:15:33.901Z",
+      "description": "leftover Old appliances and general household items",
+      "products": [
+        "Appliances",
+        "Household Items",
+        "General Waste"
+      ],
+      "internalNotes": "Standard appliance disposal - no special requirements",
+      "expectedClassification": false,
+      "industry": "Research",
+      "location": "Workshop"
+    },
+    {
+      "id": "74",
+      "customerName": "Linda Martin",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-09-27T09:42:02.379Z",
+      "description": "outdated Old computers, monitors, and office furniture",
+      "products": [
+        "Computers",
+        "Monitors",
+        "Office Furniture"
+      ],
+      "internalNotes": "Standard e-waste - no hazardous materials mentioned",
+      "expectedClassification": false,
+      "industry": "Retail",
+      "location": "Laboratory"
+    },
+    {
+      "id": "44",
+      "customerName": "Sarah Thomas",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-12-05T03:16:13.212Z",
+      "description": "used Pesticides, herbicides, and contaminated soil from crop treatment",
+      "products": [
+        "Pesticides",
+        "Herbicides",
+        "Contaminated Soil"
+      ],
+      "internalNotes": "Highly toxic agricultural chemicals - requires certified hazardous waste disposal",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Clinic"
+    },
+    {
+      "id": "91",
+      "customerName": "Mark Jones",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-04-27T05:18:36.894Z",
+      "description": "surplus Old furniture and electronics from office renovation",
+      "products": [
+        "Office Furniture",
+        "Electronics",
+        "General Waste"
+      ],
+      "internalNotes": "Customer mentioned some old computer monitors and printers",
+      "expectedClassification": false,
+      "industry": "Retail",
+      "location": "Farm"
+    },
+    {
+      "id": "76",
+      "customerName": "Christopher Moore",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-03-06T13:04:12.726Z",
+      "description": "expired Old books, magazines, and paper products from library",
+      "products": [
+        "Books",
+        "Magazines",
+        "Paper Products"
+      ],
+      "internalNotes": "Standard paper recycling - no contaminants",
+      "expectedClassification": false,
+      "industry": "Food Service",
+      "location": "Shop"
+    },
+    {
+      "id": "12",
+      "customerName": "Jessica Gonzalez",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-06-27T02:05:50.512Z",
+      "description": "surplus Laboratory chemicals, expired reagents, and contaminated glassware",
+      "products": [
+        "Laboratory Chemicals",
+        "Reagents",
+        "Glassware"
+      ],
+      "internalNotes": "Multiple hazardous chemicals including hydrofluoric acid, cyanide compounds, and radioactive isotopes",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Warehouse"
+    },
+    {
+      "id": "40",
+      "customerName": "Charles Johnson",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-04-20T15:37:49.554Z",
+      "description": "scrap Radioactive materials from research facility decommissioning",
+      "products": [
+        "Radioactive Materials",
+        "Isotopes",
+        "Nuclear Waste"
+      ],
+      "internalNotes": "Low-level radioactive waste - requires licensed disposal",
+      "expectedClassification": true,
+      "industry": "Food Service",
+      "location": "Farm"
+    },
+    {
+      "id": "81",
+      "customerName": "John Anderson",
+      "companyName": "Energy Solutions",
+      "appointmentDate": "2024-05-12T05:40:58.845Z",
+      "description": "broken Old furniture and electronics from office renovation from production facility",
+      "products": [
+        "Office Furniture",
+        "Electronics",
+        "General Waste"
+      ],
+      "internalNotes": "Customer mentioned some old computer monitors and printers",
+      "expectedClassification": false,
+      "industry": "Energy",
+      "location": "Production Facility"
+    },
+    {
+      "id": "60",
+      "customerName": "Betty Williams",
+      "companyName": "Research Solutions",
+      "appointmentDate": "2024-12-23T23:22:13.616Z",
+      "description": "clean Old appliances and general household items from garage",
+      "products": [
+        "Appliances",
+        "Household Items",
+        "General Waste"
+      ],
+      "internalNotes": "Standard appliance disposal - no special requirements",
+      "expectedClassification": false,
+      "industry": "Research",
+      "location": "Garage"
+    },
+    {
+      "id": "18",
+      "customerName": "Betty Perez",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-04-07T13:52:41.437Z",
+      "description": "surplus Medical waste from hospital renovation including sharps and contaminated materials from school",
+      "products": [
+        "Medical Waste",
+        "Sharps",
+        "Contaminated Materials"
+      ],
+      "internalNotes": "Biohazard materials - requires special medical waste disposal",
+      "expectedClassification": true,
+      "industry": "Transportation",
+      "location": "School"
+    },
+    {
+      "id": "36",
+      "customerName": "Lisa Williams",
+      "companyName": "Research Solutions",
+      "appointmentDate": "2024-08-21T02:37:59.397Z",
+      "description": "leftover Old dental equipment and office supplies from warehouse",
+      "products": [
+        "Medical Equipment",
+        "Office Supplies"
+      ],
+      "internalNotes": "Equipment may contain mercury from old dental amalgam equipment",
+      "expectedClassification": true,
+      "industry": "Research",
+      "location": "Warehouse"
+    },
+    {
+      "id": "73",
+      "customerName": "Christopher Johnson",
+      "companyName": "Hospitality Solutions",
+      "appointmentDate": "2024-06-29T05:45:28.064Z",
+      "description": "leftover Old printing presses, paper waste, and ink cartridges",
+      "products": [
+        "Printing Equipment",
+        "Paper Waste",
+        "Ink Cartridges"
+      ],
+      "internalNotes": "Ink cartridges may contain residual toner - standard disposal",
+      "expectedClassification": false,
+      "industry": "Hospitality",
+      "location": "Garage"
+    },
+    {
+      "id": "15",
+      "customerName": "Robert Smith",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-12-11T20:05:04.806Z",
+      "description": "new Construction debris, old paint cans, and asbestos tiles from laboratory",
+      "products": [
+        "Construction Debris",
+        "Paint",
+        "Asbestos Materials"
+      ],
+      "internalNotes": "CONFIRMED ASBESTOS - requires special handling and disposal procedures",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Laboratory"
+    },
+    {
+      "id": "30",
+      "customerName": "Thomas Thompson",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-06-23T14:00:20.843Z",
+      "description": "clean Radioactive materials from research facility decommissioning",
+      "products": [
+        "Radioactive Materials",
+        "Isotopes",
+        "Nuclear Waste"
+      ],
+      "internalNotes": "Low-level radioactive waste - requires licensed disposal",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Production Facility"
+    },
+    {
+      "id": "61",
+      "customerName": "Michael Taylor",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-10-25T02:14:41.412Z",
+      "description": "broken Old furniture and electronics from office renovation",
+      "products": [
+        "Office Furniture",
+        "Electronics",
+        "General Waste"
+      ],
+      "internalNotes": "Customer mentioned some old computer monitors and printers",
+      "expectedClassification": false,
+      "industry": "Warehouse",
+      "location": "Clinic"
+    },
+    {
+      "id": "78",
+      "customerName": "Lisa Thomas",
+      "companyName": "Education Solutions",
+      "appointmentDate": "2024-03-31T00:15:48.590Z",
+      "description": "broken Old clothing and textiles from retail store",
+      "products": [
+        "Clothing",
+        "Textiles",
+        "Fabric Waste"
+      ],
+      "internalNotes": "Clean textile waste - suitable for donation or recycling",
+      "expectedClassification": false,
+      "industry": "Education",
+      "location": "Clinic"
+    },
+    {
+      "id": "95",
+      "customerName": "Christopher Lopez",
+      "companyName": "Education Solutions",
+      "appointmentDate": "2024-01-02T15:46:59.270Z",
+      "description": "damaged Household items and general waste from home cleanup from school",
+      "products": [
+        "Household Items",
+        "General Waste",
+        "Recyclables"
+      ],
+      "internalNotes": "Regular household waste - nothing special",
+      "expectedClassification": false,
+      "industry": "Education",
+      "location": "School"
+    },
+    {
+      "id": "83",
+      "customerName": "James Taylor",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-04-07T00:55:49.018Z",
+      "description": "scrap Old printing presses, paper waste, and ink cartridges from workshop",
+      "products": [
+        "Printing Equipment",
+        "Paper Waste",
+        "Ink Cartridges"
+      ],
+      "internalNotes": "Ink cartridges may contain residual toner - standard disposal",
+      "expectedClassification": false,
+      "industry": "Office",
+      "location": "Workshop"
+    },
+    {
+      "id": "80",
+      "customerName": "Jessica Thompson",
+      "companyName": "Education Solutions",
+      "appointmentDate": "2024-08-01T02:14:30.260Z",
+      "description": "excess Old appliances and general household items from office building",
+      "products": [
+        "Appliances",
+        "Household Items",
+        "General Waste"
+      ],
+      "internalNotes": "Standard appliance disposal - no special requirements",
+      "expectedClassification": false,
+      "industry": "Education",
+      "location": "Office Building"
+    },
+    {
+      "id": "51",
+      "customerName": "William Smith",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-07-20T22:56:42.960Z",
+      "description": "old Old furniture and electronics from office renovation",
+      "products": [
+        "Office Furniture",
+        "Electronics",
+        "General Waste"
+      ],
+      "internalNotes": "Customer mentioned some old computer monitors and printers",
+      "expectedClassification": false,
+      "industry": "Retail",
+      "location": "Store"
+    },
+    {
+      "id": "47",
+      "customerName": "Nancy Thompson",
+      "companyName": "Education Solutions",
+      "appointmentDate": "2024-05-23T13:10:25.457Z",
+      "description": "leftover Battery disposal from electronics manufacturing facility from shop",
+      "products": [
+        "Lithium Batteries",
+        "Lead Acid Batteries",
+        "Nickel Cadmium"
+      ],
+      "internalNotes": "Various battery types - some may be damaged and leaking",
+      "expectedClassification": true,
+      "industry": "Education",
+      "location": "Shop"
+    },
+    {
+      "id": "4",
+      "customerName": "Robert Thomas",
+      "companyName": "Research Solutions",
+      "appointmentDate": "2024-07-22T14:07:58.637Z",
+      "description": "contaminated Pesticides, herbicides, and contaminated soil from crop treatment from restaurant",
+      "products": [
+        "Pesticides",
+        "Herbicides",
+        "Contaminated Soil"
+      ],
+      "internalNotes": "Highly toxic agricultural chemicals - requires certified hazardous waste disposal",
+      "expectedClassification": true,
+      "industry": "Research",
+      "location": "Restaurant"
+    },
+    {
+      "id": "64",
+      "customerName": "David Jones",
+      "companyName": "Hospitality Solutions",
+      "appointmentDate": "2024-05-05T02:19:54.666Z",
+      "description": "broken Old computers, monitors, and office furniture",
+      "products": [
+        "Computers",
+        "Monitors",
+        "Office Furniture"
+      ],
+      "internalNotes": "Standard e-waste - no hazardous materials mentioned",
+      "expectedClassification": false,
+      "industry": "Hospitality",
+      "location": "Clinic"
+    },
+    {
+      "id": "23",
+      "customerName": "Daniel Johnson",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-11-23T06:35:23.466Z",
+      "description": "new Used motor oil, brake fluid, and antifreeze from auto shop from construction site",
+      "products": [
+        "Motor Oil",
+        "Brake Fluid",
+        "Antifreeze"
+      ],
+      "internalNotes": "Standard automotive fluids - all properly contained",
+      "expectedClassification": true,
+      "industry": "Food Service",
+      "location": "Construction Site"
+    },
+    {
+      "id": "50",
+      "customerName": "Barbara White",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-01-04T18:00:21.522Z",
+      "description": "outdated Radioactive materials from research facility decommissioning from production facility",
+      "products": [
+        "Radioactive Materials",
+        "Isotopes",
+        "Nuclear Waste"
+      ],
+      "internalNotes": "Low-level radioactive waste - requires licensed disposal",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Production Facility"
+    },
+    {
+      "id": "53",
+      "customerName": "Karen Brown",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-01-21T07:16:12.268Z",
+      "description": "expired Old printing presses, paper waste, and ink cartridges from office building",
+      "products": [
+        "Printing Equipment",
+        "Paper Waste",
+        "Ink Cartridges"
+      ],
+      "internalNotes": "Ink cartridges may contain residual toner - standard disposal",
+      "expectedClassification": false,
+      "industry": "Automotive",
+      "location": "Office Building"
+    },
+    {
+      "id": "97",
+      "customerName": "Anthony Johnson",
+      "companyName": "Technology Solutions",
+      "appointmentDate": "2024-10-01T02:00:03.619Z",
+      "description": "damaged Office supplies and general business waste",
+      "products": [
+        "Office Supplies",
+        "Business Waste",
+        "General Waste"
+      ],
+      "internalNotes": "Routine office cleanup - no hazardous items",
+      "expectedClassification": false,
+      "industry": "Technology",
+      "location": "Garage"
+    },
+    {
+      "id": "1",
+      "customerName": "Jessica Rodriguez",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-05-29T06:33:49.649Z",
+      "description": "used Industrial cleaning chemicals and solvents from production line shutdown from store",
+      "products": [
+        "Chemicals",
+        "Industrial Waste",
+        "Solvents"
+      ],
+      "internalNotes": "Contains sulfuric acid and flammable solvents - handle with extreme care",
+      "expectedClassification": true,
+      "industry": "Warehouse",
+      "location": "Store"
+    },
+    {
+      "id": "72",
+      "customerName": "Maria Hernandez",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-06-12T00:24:01.301Z",
+      "description": "outdated Kitchen equipment, food waste, and cleaning supplies",
+      "products": [
+        "Kitchen Equipment",
+        "Food Waste",
+        "Cleaning Supplies"
+      ],
+      "internalNotes": "Standard restaurant waste - no hazardous materials",
+      "expectedClassification": false,
+      "industry": "Office",
+      "location": "Clinic"
+    },
+    {
+      "id": "99",
+      "customerName": "Sarah Clark",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-08-27T14:58:05.295Z",
+      "description": "used Wooden pallets and packaging materials from warehouse",
+      "products": [
+        "Wooden Pallets",
+        "Packaging Materials",
+        "Cardboard"
+      ],
+      "internalNotes": "Clean wood and cardboard - standard recycling",
+      "expectedClassification": false,
+      "industry": "Warehouse",
+      "location": "Office Building"
+    },
+    {
+      "id": "5",
+      "customerName": "Barbara Rodriguez",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-01-09T02:39:06.941Z",
+      "description": "outdated Construction debris, old paint cans, and asbestos tiles from garage",
+      "products": [
+        "Construction Debris",
+        "Paint",
+        "Asbestos Materials"
+      ],
+      "internalNotes": "CONFIRMED ASBESTOS - requires special handling and disposal procedures",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Garage"
+    },
+    {
+      "id": "92",
+      "customerName": "William Rodriguez",
+      "companyName": "Construction Solutions",
+      "appointmentDate": "2024-05-30T23:15:58.805Z",
+      "description": "contaminated Kitchen equipment, food waste, and cleaning supplies",
+      "products": [
+        "Kitchen Equipment",
+        "Food Waste",
+        "Cleaning Supplies"
+      ],
+      "internalNotes": "Standard restaurant waste - no hazardous materials",
+      "expectedClassification": false,
+      "industry": "Construction",
+      "location": "Farm"
+    },
+    {
+      "id": "35",
+      "customerName": "David Lee",
+      "companyName": "Manufacturing Solutions",
+      "appointmentDate": "2024-08-26T21:16:18.151Z",
+      "description": "new Construction debris, old paint cans, and asbestos tiles from construction site",
+      "products": [
+        "Construction Debris",
+        "Paint",
+        "Asbestos Materials"
+      ],
+      "internalNotes": "CONFIRMED ASBESTOS - requires special handling and disposal procedures",
+      "expectedClassification": true,
+      "industry": "Manufacturing",
+      "location": "Construction Site"
+    },
+    {
+      "id": "37",
+      "customerName": "Maria Lee",
+      "companyName": "Office Solutions",
+      "appointmentDate": "2024-06-23T23:09:37.760Z",
+      "description": "old Battery disposal from electronics manufacturing facility from factory",
+      "products": [
+        "Lithium Batteries",
+        "Lead Acid Batteries",
+        "Nickel Cadmium"
+      ],
+      "internalNotes": "Various battery types - some may be damaged and leaking",
+      "expectedClassification": true,
+      "industry": "Office",
+      "location": "Factory"
+    },
+    {
+      "id": "71",
+      "customerName": "Nancy Sanchez",
+      "companyName": "Research Solutions",
+      "appointmentDate": "2024-12-06T17:43:53.419Z",
+      "description": "clean Old furniture and electronics from office renovation",
+      "products": [
+        "Office Furniture",
+        "Electronics",
+        "General Waste"
+      ],
+      "internalNotes": "Customer mentioned some old computer monitors and printers",
+      "expectedClassification": false,
+      "industry": "Research",
+      "location": "Clinic"
+    },
+    {
+      "id": "43",
+      "customerName": "Sarah Harris",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-12-19T20:07:44.759Z",
+      "description": "old Used motor oil, brake fluid, and antifreeze from auto shop",
+      "products": [
+        "Motor Oil",
+        "Brake Fluid",
+        "Antifreeze"
+      ],
+      "internalNotes": "Standard automotive fluids - all properly contained",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Store"
+    },
+    {
+      "id": "96",
+      "customerName": "Elizabeth Gonzalez",
+      "companyName": "Retail Solutions",
+      "appointmentDate": "2024-01-22T09:23:32.740Z",
+      "description": "contaminated Old books, magazines, and paper products from library from restaurant",
+      "products": [
+        "Books",
+        "Magazines",
+        "Paper Products"
+      ],
+      "internalNotes": "Standard paper recycling - no contaminants",
+      "expectedClassification": false,
+      "industry": "Retail",
+      "location": "Restaurant"
+    },
+    {
+      "id": "46",
+      "customerName": "Karen Hernandez",
+      "companyName": "Technology Solutions",
+      "appointmentDate": "2024-10-29T00:34:43.888Z",
+      "description": "used Old dental equipment and office supplies from factory",
+      "products": [
+        "Medical Equipment",
+        "Office Supplies"
+      ],
+      "internalNotes": "Equipment may contain mercury from old dental amalgam equipment",
+      "expectedClassification": true,
+      "industry": "Technology",
+      "location": "Factory"
+    },
+    {
+      "id": "54",
+      "customerName": "Mark Smith",
+      "companyName": "Technology Solutions",
+      "appointmentDate": "2024-08-16T19:50:42.356Z",
+      "description": "damaged Old computers, monitors, and office furniture",
+      "products": [
+        "Computers",
+        "Monitors",
+        "Office Furniture"
+      ],
+      "internalNotes": "Standard e-waste - no hazardous materials mentioned",
+      "expectedClassification": false,
+      "industry": "Technology",
+      "location": "Shop"
+    },
+    {
+      "id": "98",
+      "customerName": "David Gonzalez",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-05-11T20:07:26.145Z",
+      "description": "scrap Old clothing and textiles from retail store",
+      "products": [
+        "Clothing",
+        "Textiles",
+        "Fabric Waste"
+      ],
+      "internalNotes": "Clean textile waste - suitable for donation or recycling",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Factory"
+    },
+    {
+      "id": "66",
+      "customerName": "Charles Jones",
+      "companyName": "Food Service Solutions",
+      "appointmentDate": "2024-11-23T05:17:23.001Z",
+      "description": "clean Old books, magazines, and paper products from library from hotel",
+      "products": [
+        "Books",
+        "Magazines",
+        "Paper Products"
+      ],
+      "internalNotes": "Standard paper recycling - no contaminants",
+      "expectedClassification": false,
+      "industry": "Food Service",
+      "location": "Hotel"
+    },
+    {
+      "id": "34",
+      "customerName": "Sarah Miller",
+      "companyName": "Automotive Solutions",
+      "appointmentDate": "2024-12-19T13:55:05.625Z",
+      "description": "old Pesticides, herbicides, and contaminated soil from crop treatment from office building",
+      "products": [
+        "Pesticides",
+        "Herbicides",
+        "Contaminated Soil"
+      ],
+      "internalNotes": "Highly toxic agricultural chemicals - requires certified hazardous waste disposal",
+      "expectedClassification": true,
+      "industry": "Automotive",
+      "location": "Office Building"
+    },
+    {
+      "id": "28",
+      "customerName": "Christopher Lopez",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-10-31T03:19:50.470Z",
+      "description": "old Medical waste from hospital renovation including sharps and contaminated materials",
+      "products": [
+        "Medical Waste",
+        "Sharps",
+        "Contaminated Materials"
+      ],
+      "internalNotes": "Biohazard materials - requires special medical waste disposal",
+      "expectedClassification": true,
+      "industry": "Warehouse",
+      "location": "Laboratory"
+    },
+    {
+      "id": "9",
+      "customerName": "Thomas Jackson",
+      "companyName": "Research Solutions",
+      "appointmentDate": "2024-01-11T19:39:18.675Z",
+      "description": "expired Chemical plant shutdown waste including corrosive acids and bases",
+      "products": [
+        "Corrosive Acids",
+        "Caustic Bases",
+        "Industrial Chemicals"
+      ],
+      "internalNotes": "High concentration chemicals - extremely dangerous",
+      "expectedClassification": true,
+      "industry": "Research",
+      "location": "Store"
+    },
+    {
+      "id": "39",
+      "customerName": "Charles Hernandez",
+      "companyName": "Technology Solutions",
+      "appointmentDate": "2024-10-28T06:39:55.600Z",
+      "description": "used Chemical plant shutdown waste including corrosive acids and bases from garage",
+      "products": [
+        "Corrosive Acids",
+        "Caustic Bases",
+        "Industrial Chemicals"
+      ],
+      "internalNotes": "High concentration chemicals - extremely dangerous",
+      "expectedClassification": true,
+      "industry": "Technology",
+      "location": "Garage"
+    },
+    {
+      "id": "27",
+      "customerName": "William White",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-02-19T21:57:48.966Z",
+      "description": "expired Battery disposal from electronics manufacturing facility from hospital",
+      "products": [
+        "Lithium Batteries",
+        "Lead Acid Batteries",
+        "Nickel Cadmium"
+      ],
+      "internalNotes": "Various battery types - some may be damaged and leaking",
+      "expectedClassification": true,
+      "industry": "Agriculture",
+      "location": "Hospital"
+    },
+    {
+      "id": "31",
+      "customerName": "Thomas Davis",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-08-14T04:04:35.542Z",
+      "description": "expired Industrial cleaning chemicals and solvents from production line shutdown from hospital",
+      "products": [
+        "Chemicals",
+        "Industrial Waste",
+        "Solvents"
+      ],
+      "internalNotes": "Contains sulfuric acid and flammable solvents - handle with extreme care",
+      "expectedClassification": true,
+      "industry": "Transportation",
+      "location": "Hospital"
+    },
+    {
+      "id": "93",
+      "customerName": "Robert Miller",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-12-01T15:48:55.232Z",
+      "description": "clean Old printing presses, paper waste, and ink cartridges",
+      "products": [
+        "Printing Equipment",
+        "Paper Waste",
+        "Ink Cartridges"
+      ],
+      "internalNotes": "Ink cartridges may contain residual toner - standard disposal",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Construction Site"
+    },
+    {
+      "id": "69",
+      "customerName": "Patricia Clark",
+      "companyName": "Transportation Solutions",
+      "appointmentDate": "2024-03-05T14:41:16.326Z",
+      "description": "scrap Wooden pallets and packaging materials from warehouse",
+      "products": [
+        "Wooden Pallets",
+        "Packaging Materials",
+        "Cardboard"
+      ],
+      "internalNotes": "Clean wood and cardboard - standard recycling",
+      "expectedClassification": false,
+      "industry": "Transportation",
+      "location": "Construction Site"
+    },
+    {
+      "id": "52",
+      "customerName": "Maria Taylor",
+      "companyName": "Agriculture Solutions",
+      "appointmentDate": "2024-10-14T09:48:23.133Z",
+      "description": "surplus Kitchen equipment, food waste, and cleaning supplies from warehouse",
+      "products": [
+        "Kitchen Equipment",
+        "Food Waste",
+        "Cleaning Supplies"
+      ],
+      "internalNotes": "Standard restaurant waste - no hazardous materials",
+      "expectedClassification": false,
+      "industry": "Agriculture",
+      "location": "Warehouse"
+    },
+    {
+      "id": "84",
+      "customerName": "Daniel Davis",
+      "companyName": "Warehouse Solutions",
+      "appointmentDate": "2024-03-17T06:01:29.214Z",
+      "description": "expired Old computers, monitors, and office furniture from factory",
+      "products": [
+        "Computers",
+        "Monitors",
+        "Office Furniture"
+      ],
+      "internalNotes": "Standard e-waste - no hazardous materials mentioned",
+      "expectedClassification": false,
+      "industry": "Warehouse",
+      "location": "Factory"
+    }
+  ],
+  "metadata": {
+    "totalRecords": 100,
+    "hazardousExpected": 50,
+    "nonHazardousExpected": 50,
+    "generatedAt": "2025-09-25T16:35:15.000Z",
+    "purpose": "Accuracy testing for hazardous booking classification"
+  }
+}

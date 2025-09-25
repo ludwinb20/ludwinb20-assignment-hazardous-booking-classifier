@@ -1,0 +1,30 @@
+{
+  "name": "hazardous-booking-classifier",
+  "version": "1.0.0",
+  "description": "System to classify waste disposal bookings as hazardous or non-hazardous",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "classify": "node classify.js",
+    "backfill": "node backfill.js",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-frontend": "cd frontend && npm install"
+  },
+  "keywords": ["hazardous", "waste", "classification", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "natural": "^6.12.0",
+    "sentiment": "^5.0.2",
+    "p-limit": "^5.0.0",
+    "bottleneck": "^2.19.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
